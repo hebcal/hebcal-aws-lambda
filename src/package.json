@@ -1,6 +1,6 @@
 {
   "name": "hebcal-aws-lambda",
-  "version": "0.9.48",
+  "version": "0.9.49",
   "description": "Hebcal Amazon Web Services Lambda responder",
   "main": "index.js",
   "type": "module",
