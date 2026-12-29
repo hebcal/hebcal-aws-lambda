@@ -1,5 +1,5 @@
 import hebcal from './hebcal-app.js';
-import { HDate } from '@hebcal/core';
+import { HDate } from '@hebcal/hdate';
 import { respond, buildResponse } from "./respond.js";
 import { getLocation, getParshaHaShavua } from "./common.js";
 import { trackEventSQS } from "./track2.js";

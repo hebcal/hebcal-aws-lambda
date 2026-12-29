@@ -1,7 +1,8 @@
 import dayjs from 'dayjs';
 import utc from 'dayjs/plugin/utc.js';
 import timezone from 'dayjs/plugin/timezone.js';
-import { HebrewCalendar, HDate, Location } from '@hebcal/core';
+import { HebrewCalendar, Location } from '@hebcal/core';
+import { HDate } from '@hebcal/hdate';
 import hebcal from './hebcal-app.js';
 
 dayjs.extend(utc);

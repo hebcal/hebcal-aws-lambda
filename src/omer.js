@@ -1,6 +1,7 @@
 import hebcal from './hebcal-app.js';
 import dayjs from 'dayjs';
-import { HDate, OmerEvent, months, greg } from '@hebcal/core';
+import { OmerEvent } from '@hebcal/core';
+import { HDate, months, greg } from '@hebcal/hdate';
 import { respond } from "./respond.js";
 import { getLocation } from "./common.js";
 

@@ -1,5 +1,5 @@
 import hebcal from './hebcal-app.js';
-import {HDate, months} from '@hebcal/core';
+import {HDate, months} from '@hebcal/hdate';
 import { respond, buildSpeechletResponse, buildResponse, getWhichHolidayResponse } from "./respond.js";
 import { getHolidaysOnDate, getParshaHaShavua, getLocation, getUpcomingEvents } from "./common.js";
 import { getOmerResponse, makeOmerSpeech } from "./omer.js";

@@ -6,7 +6,8 @@ import timezone from 'dayjs/plugin/timezone.js';
 // don't lazily load
 import {DynamoDBClient, GetItemCommand, PutItemCommand} from "@aws-sdk/client-dynamodb";
 
-import {Location, HDate, GeoLocation, Zmanim} from '@hebcal/core';
+import {Location, GeoLocation, Zmanim} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import config from './config.json' with { type: "json" };
 import pkg from './package.json' with { type: "json" };
 
